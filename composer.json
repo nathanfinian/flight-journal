@@ -10,7 +10,7 @@
         "filament/tables": "~5.0",
         "laravel/framework": "^12.0",
         "laravel/tinker": "^2.10.1",
-        "livewire/livewire": "4.0",
+        "livewire/livewire": "^4.4.9",
         "maatwebsite/excel": "^3.1",
         "mpdf/mpdf": "^8.2",
         "sheaf/cli": "^1.1",
@@ -24,9 +24,9 @@
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
-        "pestphp/pest": "^3.0",
-        "pestphp/pest-plugin-laravel": "^3.0",
-        "pestphp/pest-plugin-livewire": "^3.0"
+        "pestphp/pest": "^4.3.1",
+        "pestphp/pest-plugin-laravel": "^4.0",
+        "pestphp/pest-plugin-livewire": "^4.1"
     },
     "autoload": {
         "psr-4": {
